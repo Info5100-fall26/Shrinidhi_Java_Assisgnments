@@ -1,0 +1,3 @@
+Initial String
+
+A new string
